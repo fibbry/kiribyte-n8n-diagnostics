@@ -1,0 +1,42 @@
+{
+  "name": "n8n-doctor",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 20+ reliability doctor, zombie execution hunter, Cloudflare/proxy canary pinpointer, SQLite WAL auditor, semantic Git workflow sync & read-only MCP server for self-hosted n8n.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kiribyte <support@kiribyte.com> (https://kiribyte.com)",
+  "homepage": "https://kiribyte.com/starter-pack.html",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "n8n-doctor": "./bin/n8n-doctor.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/n8n-doctor.test.mjs tests/report.test.mjs",
+    "doctor": "node ./bin/n8n-doctor.mjs"
+  },
+  "keywords": [
+    "n8n",
+    "self-hosted",
+    "n8n-doctor",
+    "devops",
+    "healthcheck",
+    "sqlite-wal",
+    "mcp-server",
+    "docker",
+    "monitoring",
+    "zero-dependency"
+  ]
+}

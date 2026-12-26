@@ -1,0 +1,15 @@
+{
+  "baseUrl": "http://127.0.0.1:5678",
+  "workflows": [
+    {
+      "id": "101",
+      "name": "Hourly Billing Sync",
+      "maxSilenceMinutes": 75
+    },
+    {
+      "id": "204",
+      "name": "Daily Lead Enrichment",
+      "maxSilenceMinutes": 1500
+    }
+  ]
+}
